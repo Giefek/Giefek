@@ -39,6 +39,5 @@
 - [x] Reporting serious Vulnerabilities to Companies
 - [x] Dismantling cyber criminal group distributing rats
 - [ ] Taking down more cyber criminal groups spreading malware
-- [ ] Learn Windows Kernel Driver Development deeply
 
 ---
