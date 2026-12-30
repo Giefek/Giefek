@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "login": "Giefek",
+  "seed": "#342527",
+  "seedFromAvatar": false,
+  "scheme": "monochrome",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [
+    "streak",
+    "stats",
+    "projects",
+    "buttons",
+    "wave",
+    "socials"
+  ],
+  "hero": {
+    "greeting": "I'm",
+    "name": "Giefek",
+    "subtitle": "Full-Stack Developer & Cybersecurity Enthusiast",
+    "typing": false,
+    "avatarShape": "pill",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Poland"
+      },
+      {
+        "icon": "code",
+        "label": "C++ / C#"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "person",
+        "label": "Full-Stack Developer"
+      },
+      {
+        "icon": "policy",
+        "label": "Cybersecurity Enthusiast"
+      },
+      {
+        "icon": "pin_drop",
+        "label": "Malware Tracking"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "DEVELOPMENT",
+        "items": [
+          {
+            "icon": "brand:cplusplus",
+            "label": "C++"
+          },
+          {
+            "icon": "brand:dotnet",
+            "label": "C#"
+          },
+          {
+            "icon": "brand:lua",
+            "label": "Lua"
+          }
+        ]
+      },
+      {
+        "title": "TOOLS & PLATFORMS",
+        "items": [
+          {
+            "icon": "window",
+            "label": "Windows 10/11"
+          },
+          {
+            "icon": "brand:kalilinux",
+            "label": "Kali Linux"
+          },
+          {
+            "icon": "brand:vmware",
+            "label": "VMware"
+          },
+          {
+            "icon": "brand:arduino",
+            "label": "Arduino IDE"
+          },
+          {
+            "icon": "brand:mullvad",
+            "label": "Mullvad VPN"
+          },
+          {
+            "icon": "terminal",
+            "label": "Visual Studio 2022"
+          },
+          {
+            "icon": "brand:virustotal",
+            "label": "Virus Total"
+          },
+          {
+            "icon": "preview",
+            "label": "x64Dbg"
+          },
+          {
+            "icon": "engineering",
+            "label": "Cheat Engine"
+          },
+          {
+            "icon": "brand:wireshark",
+            "label": "Wireshark"
+          },
+          {
+            "icon": "brand:cloudflare",
+            "label": "Cloudflare"
+          },
+          {
+            "icon": "brand:torbrowser",
+            "label": "Tor"
+          },
+          {
+            "icon": "brand:telegram",
+            "label": "Telegram"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "pinned",
+    "repos": [],
+    "overrides": {},
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:telegram",
+        "url": "https://t.me/"
+      },
+      {
+        "icon": "brand:discord",
+        "url": "https://discord.com/"
+      },
+      {
+        "icon": "brand:x",
+        "url": "https://x.com/"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "language",
+        "label": "My website",
+        "url": "https://example.com",
+        "style": "filled"
+      },
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "",
+        "style": "tonal"
+      }
+    ]
+  }
+}

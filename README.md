@@ -1,43 +1,11 @@
-## 👤 Me
+<div align="center">
 
-- 🔎 **Nickname:** Giefek
-- 🗺️ **Location:** Poland 
-- 🗣️ **Languages:** Polish / English
-- 💻 **Programming in:** C++ / C# / Batch
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="I&#x27;m Giefek"></picture>
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
 
-## 🧠 Knowledge Areas
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-- 🧬 Reverse Engineering & Malware Analysis
-- 🔎 Vulnerability Research & Exploit Discovery
-- 🔌 Kernel Driver Development
-- 🎯 OS & Application Vulnerability Analysis
-- 🛠️ Low-Level & Systems Programming
-- 🔒 Cryptography
-- 🗝️ License & Key-Based Authentication Systems
-- ⚙️ Session & Process Management
-- 🪟 Working with Windows (10 & 11)
-- 💻 CLI & GUI Tool Development
-- 🛜 Network Monitoring
-- 🧠 Fullstack Development
-- 🗄️ Database Design & Management
+<a href="https://metawka.github.io/expressive-profile/?from=Giefek"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
 
----
-
-## 🎯 Milestones
-
-- [x] Get into Development
-- [x] Get into Malware Analysis
-- [x] Dive into Fullstack Development
-- [x] Master Windows (10 & 11)
-- [x] Learn C++ deeply
-- [x] Learn C# deeply
-- [x] Learn Batch deeply
-- [x] Build automation Tools
-- [x] Save people from Cyberattacks
-- [x] Reporting serious Vulnerabilities to Companies
-- [x] Dismantling cyber criminal group distributing rats
-- [ ] Taking down more cyber criminal groups spreading malware
-
----
+</div>
